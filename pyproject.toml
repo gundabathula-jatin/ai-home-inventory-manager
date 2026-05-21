@@ -1,0 +1,23 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "home-inventory-manager"
+version = "0.1.0"
+description = "LLM-powered multi-agentic home inventory manager — agents defined in markdown"
+requires-python = ">=3.9"
+dependencies = [
+    "python-telegram-bot[ext]>=21.0",
+    "aiosqlite>=0.20",
+    "langchain-core>=0.3",
+    "langchain-ollama>=0.2",
+    "langchain-groq>=0.2",
+    "pyyaml>=6.0",
+]
+
+[project.scripts]
+him = "src.bot:main"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src"]

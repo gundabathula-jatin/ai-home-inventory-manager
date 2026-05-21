@@ -1,0 +1,26 @@
+# Virtual environment
+.venv/
+
+# Environment variables (secrets)
+.env
+
+# Database
+inventory.db
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+dist/
+build/
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
